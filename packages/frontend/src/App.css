@@ -1,0 +1,23 @@
+.app-layout {
+  min-height: 100vh;
+}
+
+.app-content {
+  padding: 16px;
+}
+
+.home-page {
+  padding: 16px;
+}
+
+.welcome-card {
+  margin-bottom: 24px;
+}
+
+.action-buttons {
+  margin-top: 24px;
+}
+
+.about-page {
+  padding: 16px;
+}
