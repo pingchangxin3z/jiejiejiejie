@@ -4,6 +4,16 @@
 
 ChronoVerse 是一个基于时间价值的技能交易元宇宙平台，用户可以通过贡献和交换技能来构建个人价值网络。
 
+## 👥 团队
+
+**小组名**: 桀桀桀桀
+
+**团队成员**:
+- 张圣言
+- 张伟宁
+- 李泷
+- 张祖洲
+
 ## 🌟 核心特性
 
 - **时间价值系统**: 将技能转化为可交易的时间积分
@@ -220,10 +230,6 @@ docker-compose up -d
 3. 提交更改: `git commit -m 'Add some amazing feature'`
 4. 推送分支: `git push origin feature/amazing-feature`
 5. 提交 Pull Request
-
-## 📄 许可证
-
-本项目采用 MIT 许可证 - 查看 [LICENSE](LICENSE) 文件了解详情。
 
 ## 🔮 路线图
 
