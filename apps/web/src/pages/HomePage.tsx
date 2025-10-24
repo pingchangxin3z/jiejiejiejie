@@ -1,7 +1,19 @@
 import { motion } from 'framer-motion'
 import { Star, Clock, Users, Zap } from 'lucide-react'
+import { MobiusStrip } from '../components/MobiusStrip'
+import { useNavigate } from 'react-router-dom'
 
 export function HomePage() {
+  const navigate = useNavigate()
+
+  const handleStartExplore = () => {
+    navigate('/ai-learning')
+  }
+
+  const handleLearnMore = () => {
+    navigate('/about')
+  }
+
   return (
     <div className="min-h-screen flex flex-col items-center justify-center px-4 relative">
       {/* 背景装饰 */}
@@ -21,7 +33,7 @@ export function HomePage() {
         >
           <div className="inline-flex items-center justify-center w-32 h-32 rounded-full bg-gradient-to-br from-nebula-purple to-pulse-cyan p-1 mb-6">
             <div className="w-full h-full rounded-full bg-cosmic-black flex items-center justify-center">
-              <Clock className="w-16 h-16 text-stellar-silver" />
+              <MobiusStrip size="lg" />
             </div>
           </div>
           <h1 className="text-6xl md:text-8xl font-cosmic font-bold text-transparent bg-clip-text bg-gradient-to-r from-nebula-purple to-pulse-cyan mb-4">
@@ -86,10 +98,16 @@ export function HomePage() {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="flex flex-col sm:flex-row gap-4 justify-center"
         >
-          <button className="px-8 py-4 bg-gradient-to-r from-nebula-purple to-pulse-cyan text-cosmic-black font-semibold rounded-full hover:shadow-lg hover:shadow-nebula-purple/50 transition-all duration-300 planet-hover">
+          <button
+            onClick={handleStartExplore}
+            className="px-8 py-4 bg-gradient-to-r from-nebula-purple to-pulse-cyan text-cosmic-black font-semibold rounded-full hover:shadow-lg hover:shadow-nebula-purple/50 transition-all duration-300 planet-hover"
+          >
             开始探索
           </button>
-          <button className="px-8 py-4 border border-stellar-silver/30 text-stellar-silver font-semibold rounded-full hover:bg-stellar-silver/10 transition-all duration-300">
+          <button
+            onClick={handleLearnMore}
+            className="px-8 py-4 border border-stellar-silver/30 text-stellar-silver font-semibold rounded-full hover:bg-stellar-silver/10 transition-all duration-300"
+          >
             了解更多
           </button>
         </motion.div>

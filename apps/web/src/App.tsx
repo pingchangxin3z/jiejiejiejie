@@ -3,6 +3,9 @@ import { motion } from 'framer-motion'
 import { HomePage } from './pages/HomePage'
 import { MarketplacePage } from './pages/MarketplacePage'
 import { ProfilePage } from './pages/ProfilePage'
+import { DemandCenterPage } from './pages/DemandCenterPage'
+import { AILearningPathPage } from './pages/AILearningPathPage'
+import { AboutPage } from './pages/AboutPage'
 import { Layout } from './components/Layout'
 import { CosmicBackground } from './components/CosmicBackground'
 
@@ -24,6 +27,9 @@ function App() {
             <Routes>
               <Route path="/" element={<HomePage />} />
               <Route path="/marketplace" element={<MarketplacePage />} />
+              <Route path="/demand-center" element={<DemandCenterPage />} />
+              <Route path="/ai-learning" element={<AILearningPathPage />} />
+              <Route path="/about" element={<AboutPage />} />
               <Route path="/profile" element={<ProfilePage />} />
             </Routes>
           </motion.div>

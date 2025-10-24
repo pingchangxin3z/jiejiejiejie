@@ -1,7 +1,8 @@
 import { motion } from 'framer-motion'
 import { Link, useLocation } from 'react-router-dom'
-import { Home, Store, User, Clock, Moon, Sun } from 'lucide-react'
+import { Home, Store, User, Clock, Moon, Sun, Target, Brain } from 'lucide-react'
 import { useState } from 'react'
+import { MobiusStrip } from './MobiusStrip'
 
 export function Layout({ children }: { children: React.ReactNode }) {
   const location = useLocation()
@@ -9,7 +10,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
 
   const navigation = [
     { name: '首页', href: '/', icon: Home },
-    { name: '技能星图', href: '/marketplace', icon: Store },
+    { name: '交易星图', href: '/marketplace', icon: Store },
+    { name: '需求中心', href: '/demand-center', icon: Target },
+    { name: 'AI学习', href: '/ai-learning', icon: Brain },
+    { name: '关于平台', href: '/about', icon: Clock },
     { name: '个人档案', href: '/profile', icon: User },
   ]
 
@@ -27,9 +31,9 @@ export function Layout({ children }: { children: React.ReactNode }) {
           <div className="flex items-center justify-between h-16">
             {/* Logo */}
             <Link to="/" className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-full bg-gradient-to-br from-nebula-purple to-pulse-cyan p-0.5">
-                <div className="w-full h-full rounded-full bg-cosmic-black flex items-center justify-center">
-                  <Clock className="w-4 h-4 text-stellar-silver" />
+              <div className="rounded-full bg-gradient-to-br from-nebula-purple to-pulse-cyan p-0.5">
+                <div className="rounded-full bg-cosmic-black flex items-center justify-center">
+                  <MobiusStrip size="sm" animated={false} />
                 </div>
               </div>
               <span className="text-lg font-cosmic font-bold text-transparent bg-clip-text bg-gradient-to-r from-nebula-purple to-pulse-cyan">
